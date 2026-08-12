@@ -91,7 +91,7 @@
       "steps": 20,
       "denoise": 1,
       "model": [
-        "127",
+        "152",
         0
       ]
     },
@@ -131,7 +131,7 @@
   "126": {
     "inputs": {
       "model": [
-        "127",
+        "152",
         0
       ],
       "conditioning": [
@@ -323,6 +323,20 @@
     "class_type": "LoadAudio",
     "_meta": {
       "title": "Load Reference Audio"
+    }
+  }
+  ,
+  "152": {
+    "inputs": {
+      "attention": "comfy kitchen attention",
+      "model": [
+        "127",
+        0
+      ]
+    },
+    "class_type": "ModelAttentionBackend",
+    "_meta": {
+      "title": "Comfy Kitchen Attention"
     }
   }
 }

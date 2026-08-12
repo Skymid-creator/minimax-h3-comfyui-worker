@@ -3,6 +3,7 @@
 This image extends RunPod's ComfyUI serverless worker with:
 
 - ComfyUI `v0.32.0` pinned exactly.
+- Built-in Comfy Kitchen attention selected per workflow, with ComfyUI's safe PyTorch fallback when unavailable.
 - MiniMax H3 API workflow for three images, one video, and one audio file.
 - HTTPS/base64 media inputs.
 - Video/audio output discovery.
