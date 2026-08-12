@@ -1,0 +1,13 @@
+novita_minimax_h3:
+  base_path: /runpod-volume
+  checkpoints: models/checkpoints/
+  clip: models/text_encoders/
+  text_encoders: models/text_encoders/
+  clip_vision: models/clip_vision/
+  diffusion_models: models/diffusion_models/
+  unet: models/diffusion_models/
+  vae: models/vae/
+  loras: models/loras/
+  embeddings: models/embeddings/
+  controlnet: models/controlnet/
+  upscale_models: models/upscale_models/
