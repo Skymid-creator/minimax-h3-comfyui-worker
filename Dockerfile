@@ -1,4 +1,4 @@
-FROM runpod/worker-comfyui:5.8.7-base
+FROM runpod/worker-comfyui:5.8.6-base
 
 ARG COMFYUI_VERSION=v0.32.0
 
